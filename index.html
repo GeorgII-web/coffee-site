@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ember &amp; Bean — Small-batch coffee</title>
+  <meta name="description" content="Ember & Bean: small-batch roasted coffee, a cosy café and beans delivered to your door.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="#top">Ember <span>&amp;</span> Bean</a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="nav-links">
+      <a href="#menu">Menu</a>
+      <a href="#beans">Beans</a>
+      <a href="#about">About</a>
+      <a href="#visit">Visit</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Roasted this week, poured today</p>
+        <h1>Coffee worth slowing down for.</h1>
+        <p class="lead">Small-batch roasts from farms we know by name, brewed with care in our little café — or shipped fresh to your door.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#beans">Shop beans</a>
+          <a class="btn ghost" href="#menu">See the menu</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="cup">
+          <div class="steam"><span></span><span></span><span></span></div>
+          <div class="cup-body"></div>
+          <div class="cup-handle"></div>
+          <div class="saucer"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section">
+      <h2>Menu</h2>
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-tab="espresso" role="tab">Espresso bar</button>
+        <button class="tab" data-tab="filter" role="tab">Filter</button>
+        <button class="tab" data-tab="sweet" role="tab">Something sweet</button>
+      </div>
+      <ul class="menu-list" data-panel="espresso">
+        <li><span>Espresso</span><i></i><b>€2.40</b></li>
+        <li><span>Cortado</span><i></i><b>€3.10</b></li>
+        <li><span>Flat white</span><i></i><b>€3.60</b></li>
+        <li><span>Cappuccino</span><i></i><b>€3.50</b></li>
+        <li><span>Oat latte</span><i></i><b>€3.90</b></li>
+      </ul>
+      <ul class="menu-list" data-panel="filter" hidden>
+        <li><span>V60 pour-over</span><i></i><b>€4.20</b></li>
+        <li><span>AeroPress</span><i></i><b>€3.80</b></li>
+        <li><span>Batch brew</span><i></i><b>€2.90</b></li>
+        <li><span>Cold brew</span><i></i><b>€4.00</b></li>
+      </ul>
+      <ul class="menu-list" data-panel="sweet" hidden>
+        <li><span>Cardamom bun</span><i></i><b>€3.20</b></li>
+        <li><span>Almond croissant</span><i></i><b>€3.40</b></li>
+        <li><span>Dark chocolate cookie</span><i></i><b>€2.50</b></li>
+        <li><span>Basque cheesecake</span><i></i><b>€4.80</b></li>
+      </ul>
+    </section>
+
+    <section id="beans" class="section alt">
+      <h2>Our beans</h2>
+      <p class="section-lead">Roasted on Tuesdays, shipped by Thursday. 250 g bags, whole bean or ground.</p>
+      <div class="cards">
+        <article class="card">
+          <div class="swatch" style="--c1:#c9864a;--c2:#7a3e1d"></div>
+          <h3>Sunrise Blend</h3>
+          <p class="origin">Brazil · Ethiopia</p>
+          <p>Milk chocolate, hazelnut, a hint of apricot. Our everyday espresso.</p>
+          <div class="card-foot"><b>€11.50</b><button class="btn small add" data-name="Sunrise Blend">Add</button></div>
+        </article>
+        <article class="card">
+          <div class="swatch" style="--c1:#e0a96d;--c2:#a0522d"></div>
+          <h3>Yirgacheffe</h3>
+          <p class="origin">Ethiopia · washed</p>
+          <p>Jasmine, bergamot, lemon tea. Bright and floral on filter.</p>
+          <div class="card-foot"><b>€14.00</b><button class="btn small add" data-name="Yirgacheffe">Add</button></div>
+        </article>
+        <article class="card">
+          <div class="swatch" style="--c1:#8b5a3c;--c2:#3b2416"></div>
+          <h3>Night Owl</h3>
+          <p class="origin">Colombia · Sumatra</p>
+          <p>Dark cocoa, molasses, cedar. Bold, round, low acidity.</p>
+          <div class="card-foot"><b>€12.00</b><button class="btn small add" data-name="Night Owl">Add</button></div>
+        </article>
+        <article class="card">
+          <div class="swatch" style="--c1:#d8b384;--c2:#6f4e37"></div>
+          <h3>Decaf Mountain</h3>
+          <p class="origin">Mexico · Swiss water</p>
+          <p>Caramel, red apple, toasted almond. All the taste, none of the jitters.</p>
+          <div class="card-foot"><b>€12.50</b><button class="btn small add" data-name="Decaf Mountain">Add</button></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div>
+        <h2>About us</h2>
+        <p>Ember &amp; Bean started with a second-hand roaster in a garage and a stubborn belief that good coffee should be honest coffee. Today we roast in small batches, pay above fair-trade prices and keep every bag traceable to the farm.</p>
+        <p>Come for the flat white, stay for the conversation.</p>
+      </div>
+      <ul class="stats">
+        <li><b>12</b><span>partner farms</span></li>
+        <li><b>48 h</b><span>roast to shipment</span></li>
+        <li><b>100%</b><span>compostable bags</span></li>
+      </ul>
+    </section>
+
+    <section id="visit" class="section alt visit">
+      <div>
+        <h2>Visit</h2>
+        <p>Hauptstraße 12<br>Your Town</p>
+        <table class="hours">
+          <tr><td>Mon – Fri</td><td>7:30 – 18:00</td></tr>
+          <tr><td>Saturday</td><td>9:00 – 17:00</td></tr>
+          <tr><td>Sunday</td><td>10:00 – 15:00</td></tr>
+        </table>
+        <p class="open-now" id="openNow"></p>
+      </div>
+      <form class="newsletter" id="newsletter">
+        <h3>Fresh roast news</h3>
+        <p>New origins and café events, once a month. No spam.</p>
+        <input type="email" required placeholder="you@example.com" aria-label="Email">
+        <button class="btn primary" type="submit">Subscribe</button>
+        <p class="form-msg" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Ember &amp; Bean · Roasted with care</p>
+  </footer>
+
+  <div class="cart-pill" id="cartPill" hidden>🛒 <span id="cartCount">0</span></div>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
