@@ -70,7 +70,10 @@ Follows the system (`prefers-color-scheme`), also live. The toggle overrides it 
   "today" until 13:00 (`MARKET_CLOSES` in `script.js`), then "in 7 days".
 - Market intro (`.market-intro`): text left, `.market-art` right: an inline SVG line drawing of the market stall
   (striped awning, MIJOTA sign, espresso machine, cups, pour-over, football on the grass), gold stroke and
-  `.tint` fills at 14 % gold. Hidden on phones.
+  `.tint` fills at 14 % gold. On phones it sits centred under the text, 240 px wide at most.
+- About art (`.about-art`, under the About text): an inline SVG line drawing of the roastery in the same style as
+  the market stall (shares its CSS): drum roaster with hopper, chimney with steam, front door and gauge, cooling tray,
+  MIJOTA plaque on the base, control box, a bean sack. Centred on phones, 240 px wide at most.
 - About title: a coffee branch icon after the text (`.title-icon`, 0.82 em, same line style); reuse the class for
   another section title.
 - Buttons over a bag (zoomed view) use the bag's own colours, not gold: see the `coffee-packs` skill.
@@ -85,7 +88,7 @@ Follows the system (`prefers-color-scheme`), also live. The toggle overrides it 
 - Hero art: a collage (`.collage` in `index.html`): a random bag (block `heroBags` renders every bag front, turned
   -22deg, not clickable, the first visible; an inline script right after them picks one before the first paint), the
   cup in front of it on the right and four `.bean`s. The cup is an inline SVG (porcelain gradients, crema, blurred
-  shadows; its ids start with `cup`), the steam paths use `currentColor` = `--ink`. No image files. Hidden on phones.
+  shadows; its ids start with `cup`), the steam paths use `currentColor` = `--ink`. No image files. On phones (≤ 760 px) it sits under the buttons at `zoom: .72`.
   Keep it about 320 px high so the bags below still peek into the first screen.
 - Overlays (`.pack-modal`, `.cart`, `.notice`) need `[hidden] { display: none; }` and a fade / slide via a class.
 - Check both themes and a 760 px wide mobile view after any visual change; screenshots to `var/`.

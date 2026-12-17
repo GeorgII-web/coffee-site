@@ -270,6 +270,7 @@ a { color: inherit; }
 .about { grid-template-columns: minmax(0, 620px) minmax(0, 416px); }
 .about > *, .visit-grid > * { margin: 0; max-width: none; }
 .about p { color: var(--muted); font-weight: 300; }
+.about .about-art { display: block; margin-top: 2rem; width: clamp(220px, 26vw, 300px); } /* the roastery, under the text */
 .stats { list-style: none; padding: 0; display: grid; gap: 0; align-content: center; }
 .stats li { border-bottom: 1px solid var(--line); padding: 1.2rem 0; }
 .stats li:first-child { border-top: 1px solid var(--line); }
@@ -297,13 +298,13 @@ a { color: inherit; }
 /* market intro: text left, a line drawing of the market stall right (inline SVG in index.html) */
 .market-intro { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 3rem; align-items: center; }
 .market-intro .section-lead { margin-right: 0; }
-.market-art {
+.market-art, .about-art {
   width: clamp(200px, 24vw, 290px); height: auto; fill: none; stroke: var(--brand); stroke-width: 1.3;
   stroke-linecap: round; stroke-linejoin: round;
 }
-.market-art .tint { fill: color-mix(in srgb, var(--brand) 14%, transparent); stroke: none; }
-.market-art text { fill: var(--brand); stroke: none; font: 500 11px Jost, sans-serif; letter-spacing: .18em; }
-.market-art .steam-line { opacity: .6; }
+.market-art .tint, .about-art .tint { fill: color-mix(in srgb, var(--brand) 14%, transparent); stroke: none; }
+.market-art text, .about-art text { fill: var(--brand); stroke: none; font: 500 11px Jost, sans-serif; letter-spacing: .18em; }
+.market-art .steam-line, .about-art .steam-line { opacity: .6; }
 /* countdown to the next Saturday market (script.js) */
 .market-next {
   display: inline-flex; align-items: center; gap: .7rem; margin-top: 0; margin-bottom: 1.4rem; padding: .6rem 1.2rem .6rem 1rem;
@@ -574,9 +575,12 @@ a { color: inherit; }
   .nav-links.open { display: flex; }
   .nav-links a { padding: 1rem 1.5rem; }
   .hero, .about, .visit-grid, .farms { grid-template-columns: 1fr; }
-  .hero-art { display: none; } /* phones: the bags come right after the text */
-  .market-intro { grid-template-columns: 1fr; }
-  .market-art { display: none; }
+  /* phones: the collage goes under the buttons, scaled down */
+  .hero { gap: 1.2rem; }
+  .collage { zoom: .72; }
+  .market-intro { grid-template-columns: 1fr; gap: 1.5rem; }
+  .market-art { width: min(240px, 70%); justify-self: center; } /* phones: under the text */
+  .about .about-art { width: min(240px, 70%); margin-inline: auto; }
   /* both hero buttons on one row */
   .hero-actions { gap: .6rem; }
   .hero-actions .btn { padding-inline: 1.1rem; letter-spacing: .14em; gap: .55em; }
