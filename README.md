@@ -10,3 +10,8 @@ python3 -m http.server 8080
 ```
 
 Files: `index.html`, `style.css`, `script.js`.
+
+## Deploy
+
+Every push to `main` deploys to GitHub Pages (`.github/workflows/pages.yml`); manual run from the Actions tab.
+One-time setup: Settings → Pages → Source: **GitHub Actions**.
