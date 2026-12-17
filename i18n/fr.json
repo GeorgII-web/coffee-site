@@ -1,0 +1,245 @@
+{
+  "lang": "fr",
+  "locale": "fr-FR",
+  "name": "FR",
+  "meta": {
+    "title": "MIJOTA — Café torréfié en petits lots, Heidelberg",
+    "description": "MIJOTA : café torréfié en petits lots à Heidelberg, livré frais chez vous."
+  },
+  "nav": {
+    "menu": "Marché",
+    "beans": "Boutique",
+    "origins": "Origines",
+    "about": "À propos",
+    "visit": "Accès",
+    "openMenu": "Ouvrir le menu",
+    "language": "Langue",
+    "themeToLight": "Passer au thème clair",
+    "themeToDark": "Passer au thème sombre"
+  },
+  "hero": {
+    "eyebrow": "Torréfié à Heidelberg",
+    "title": "Un café qui mérite qu'on ralentisse.",
+    "lead": "Des torréfactions en petits lots, issues de fermes que nous connaissons par leur nom, préparées avec soin dans notre petit café — ou livrées fraîches chez vous.",
+    "shop": "Acheter",
+    "taste": "Goûter"
+  },
+  "menu": {
+    "eyebrow": "Marché du samedi · Heidelberg-Rohrbach",
+    "title": "Un café qui a du goût, préparé devant vous.",
+    "lead": "Chaque samedi, notre bar à café s'installe au marché local, sur le terrain de foot de Rohrbach, avec nos propres torréfactions préparées à la minute.",
+    "map": "Ouvrir dans Google Maps",
+    "next": {
+      "today": "Aujourd’hui au marché – passez nous voir !",
+      "tomorrow": "Demain au marché",
+      "days": "Prochain marché dans {n} jours · {date}"
+    },
+    "tabs": { "espresso": "Bar à espresso", "filter": "Filtre", "sweet": "Une douceur" },
+    "items": {
+      "espresso": "Espresso",
+      "cortado": "Cortado",
+      "flat-white": "Flat white",
+      "cappuccino": "Cappuccino",
+      "oat-latte": "Latte à l'avoine",
+      "v60": "Filtre V60",
+      "aeropress": "AeroPress",
+      "batch-brew": "Café filtre",
+      "cold-brew": "Cold brew",
+      "cardamom-bun": "Brioche à la cardamome",
+      "almond-croissant": "Croissant aux amandes",
+      "chocolate-cookie": "Cookie au chocolat noir",
+      "cheesecake": "Cheesecake basque"
+    }
+  },
+  "beans": {
+    "lead": "Torréfiés le mardi, expédiés avant jeudi. Cliquez sur un sachet pour lire son étiquette."
+  },
+  "origins": {
+    "lead": "Six fermes sur trois continents. Nous achetons en direct ou par des importateurs que nous connaissons, payons au-dessus du prix équitable et gardons chaque lot traçable.",
+    "params": {
+      "region": "Région",
+      "altitude": "Altitude",
+      "variety": "Variété",
+      "process": "Traitement",
+      "harvest": "Récolte",
+      "coffee": "Notre café"
+    },
+    "farms": {
+      "los-naranjos": {
+        "name": "Los Naranjos",
+        "country": "Salvador",
+        "process": "Nature",
+        "story": "Une ferme familiale sur les pentes du volcan Santa Ana, ombragée par les orangers qui lui ont donné son nom. Les cerises de Pacamara sèchent lentement trois semaines sur des lits surélevés."
+      },
+      "san-juan": {
+        "name": "Petits producteurs de San Juan",
+        "country": "Mexique",
+        "process": "Lavé",
+        "story": "Quarante familles cultivant chacune un à trois hectares dans la forêt de nuages du Chiapas. Elles traitent ensemble dans un moulin communautaire et partagent la prime."
+      },
+      "huila": {
+        "name": "Producteurs du Huila",
+        "country": "Colombie",
+        "process": "Lavé",
+        "story": "De petites fermes autour de Pitalito, au sud du Huila, où les nuits fraîches ralentissent la maturation. La base de notre espresso Night Owl, choisie lot par lot chaque saison."
+      },
+      "konga": {
+        "name": "Coopérative Konga",
+        "country": "Éthiopie",
+        "process": "Lavé",
+        "story": "Du café de jardin de milliers de petits producteurs de la zone Gedeo, berceau du style floral de Yirgacheffe. Lavé et séché sur lits africains à la station de la coopérative."
+      },
+      "nyeri": {
+        "name": "Petits producteurs de Nyeri",
+        "country": "Kenya",
+        "process": "Lavé",
+        "story": "Sol volcanique rouge sur les pentes du mont Kenya et les variétés SL classiques. Double fermentation et trempage donnent la tasse vive et juteuse qui fait la réputation du Kenya."
+      },
+      "gayo": {
+        "name": "Coopérative des hauts plateaux Gayo",
+        "country": "Indonésie",
+        "process": "Décorticage humide",
+        "story": "Haut dans les montagnes d'Aceh, à Sumatra, le café pousse entre pins et avocatiers. Le décorticage humide donne le corps profond, terreux et épicé de la région."
+      }
+    }
+  },
+  "about": {
+    "text": "MIJOTA est né d'un torréfacteur d'occasion dans un garage de Heidelberg et d'une conviction tenace : un bon café doit être un café honnête. Aujourd'hui, nous torréfions en petits lots, payons au-dessus des prix du commerce équitable et chaque sachet est traçable jusqu'à la ferme.",
+    "tagline": "Venez pour le flat white, restez pour la conversation.",
+    "stats": [
+      { "value": "12", "label": "fermes partenaires" },
+      { "value": "48 h", "label": "de la torréfaction à l'expédition" },
+      { "value": "100 %", "label": "sachets compostables" }
+    ]
+  },
+  "visit": {
+    "roastery": {
+      "title": "Torréfaction"
+    },
+    "market": {
+      "title": "Marché du samedi",
+      "text": "Chaque samedi, notre bar à café s'installe au marché sur le terrain de foot : espresso, café filtre et nos grains à emporter."
+    },
+    "map": "Ouvrir dans Google Maps",
+    "hours": [
+      { "days": "Lun – Ven", "time": "7h30 – 18h00" },
+      { "days": "Samedi", "time": "9h00 – 17h00" },
+      { "days": "Dimanche", "time": "10h00 – 15h00" }
+    ],
+    "openNow": "Ouvert maintenant",
+    "closedNow": "Fermé pour le moment"
+  },
+  "footer": "Heidelberg-Rohrbach",
+  "legal": {
+    "imprint": "Mentions légales",
+    "privacy": "Politique de confidentialité",
+    "terms": "CGV & rétractation",
+    "termsShort": "CGV",
+    "withdrawal": "droit de rétractation",
+    "shippingLink": "frais de livraison",
+    "back": "Retour à MIJOTA",
+    "priceNote": "Tous les prix TVA incluse. Cafés hors {shipping}.",
+    "translation": "Cette traduction est fournie pour votre confort ; seule la version allemande fait foi.",
+    "notice": {
+      "title": "Confidentialité",
+      "ok": "OK",
+      "text": "Pas de cookies, pas de suivi. Votre navigateur ne garde que ce dont le site a besoin, comme votre panier. Plus d'informations dans la {privacy}."
+    }
+  },
+  "pack": {
+    "region": "Région",
+    "farm": "Ferme / Producteur",
+    "variety": "Variété",
+    "process": "Process",
+    "altitude": "Altitude",
+    "taste": "Notes",
+    "roasted": "Torréfié le",
+    "bestBefore": "À consommer de préférence avant le",
+    "add": "Ajouter au panier",
+    "close": "Fermer",
+    "added": "{name} ajouté au panier",
+    "hints": {
+      "region": "La zone où pousse le café. Son sol, son climat et son altitude façonnent le goût.",
+      "farm": "Qui a cultivé et préparé le café. Nous achetons à des producteurs connus, chaque sachet est traçable.",
+      "variety": "La variété du caféier, comme le cépage d’un vin. Chacune a son goût.",
+      "process": "Comment la cerise cueillie est devenue un grain vert sec. Cela change le goût autant que l’origine.",
+      "altitude": "Hauteur au-dessus de la mer. Plus haut, les nuits sont fraîches, les cerises mûrissent lentement et la tasse est plus vive et complexe.",
+      "taste": "Les arômes que le café tient de son origine et de sa torréfaction. Rien n’est ajouté.",
+      "roasted": "Le café doit reposer quelques jours après la torréfaction et reste au meilleur pendant environ deux mois.",
+      "bestBefore": "Toujours bon après cette date, seul l’arôme s’estompe. Gardez le sachet fermé, au frais et à l’abri de la lumière."
+    },
+    "glossary": {
+      "natural": { "term": "Naturel", "hint": "La cerise entière sèche au soleil avec le grain à l’intérieur. Sucré, fruité et corsé." },
+      "washed": { "term": "Lavé", "hint": "La pulpe est retirée et le grain lavé avant séchage. Net, vif et clair." },
+      "pacamara": { "term": "Pacamara", "hint": "Un croisement de Pacas et Maragogype du Salvador. Gros grains, intense et juteux." },
+      "bourbon": { "term": "Bourbon", "hint": "Une variété classique nommée d’après la Réunion, autrefois île Bourbon. Douce et équilibrée." },
+      "typica": { "term": "Typica", "hint": "L’une des plus anciennes variétés, mère de bien d’autres. Nette et délicate." },
+      "caturra": { "term": "Caturra", "hint": "Une petite mutation naturelle du Bourbon. Vive avec une belle douceur." },
+      "castillo": { "term": "Castillo", "hint": "Une variété colombienne créée pour résister à la rouille. Douce et ronde." },
+      "microLot": { "term": "Micro-lot", "hint": "Un petit lot d’une seule ferme ou parcelle, gardé à part parce qu’il se distingue." },
+      "communityLot": { "term": "Lot communautaire", "hint": "Le café de nombreux petits producteurs d’une région, préparé ensemble." },
+      "houseBlend": { "term": "Assemblage maison", "hint": "Notre propre assemblage de plusieurs cafés, pour un goût rond et constant." },
+      "filter": { "term": "Filtre", "hint": "Torréfié plus clair pour la méthode douce, la cafetière filtre ou le piston." },
+      "espresso": { "term": "Espresso", "hint": "Torréfié un peu plus foncé pour machine expresso et cafetière italienne. Se marie bien avec le lait." },
+      "wholeBeans": { "term": "Grains entiers", "hint": "Moudre juste avant l’infusion : le café moulu perd son arôme en quelques minutes." }
+    }
+  },
+  "cart": {
+    "open": "Ouvrir le panier",
+    "title": "Votre panier",
+    "close": "Fermer",
+    "empty": "Votre panier est vide.",
+    "browse": "Choisir un café",
+    "remove": "Retirer",
+    "less": "Un de moins",
+    "more": "Un de plus",
+    "total": "Total",
+    "payNote": "Paiement à la livraison ou au retrait.",
+    "checkout": "Commander",
+    "back": "Retour au panier",
+    "details": "Livraison",
+    "name": "Nom complet",
+    "phone": "Téléphone",
+    "email": "E-mail",
+    "address": "Rue, code postal, ville",
+    "placeOrder": "Commander avec obligation de paiement",
+    "thanksTitle": "Merci",
+    "thanks": "La commande {id} est enregistrée. Nous vous appellerons au {phone} pour confirmer la livraison.",
+    "done": "Continuer",
+    "subtotal": "Sous-total",
+    "shipping": "Livraison",
+    "free": "Gratuite",
+    "freeFrom": "Livraison gratuite dès {amount}",
+    "vat": "TVA incluse",
+    "accept": "J'ai lu les {terms} et les informations sur le {withdrawal}.",
+    "privacy": "Nous utilisons vos données uniquement pour cette commande. Plus d'informations dans la {privacy}.",
+    "sending": "Envoi…",
+    "error": "La commande n'a pas pu être envoyée. Veuillez réessayer ou nous appeler."
+  },
+  "packs": {
+    "los-angeles": {
+      "country": "Salvador",
+      "lot": "Micro-lot",
+      "process": "Naturel",
+      "farm": "Los Angeles / Los Naranjos Coffee",
+      "tags": ["Café torréfié", "Grains entiers", "Filtre"],
+      "taste": ["Myrtilles séchées", "Chocolat au lait", "Caramel"]
+    },
+    "san-juan": {
+      "country": "Mexique",
+      "lot": "Lot communautaire",
+      "process": "Lavé",
+      "farm": "Petits producteurs de San Juan",
+      "tags": ["Café torréfié", "Grains entiers", "Espresso"],
+      "taste": ["Pomme rouge", "Cacao", "Sucre roux"]
+    },
+    "night-owl": {
+      "country": "Colombie",
+      "lot": "Assemblage maison",
+      "process": "Lavé",
+      "farm": "Producteurs divers",
+      "tags": ["Café torréfié", "Grains entiers", "Espresso"],
+      "taste": ["Cacao noir", "Mélasse", "Cèdre"]
+    }
+  }
+}

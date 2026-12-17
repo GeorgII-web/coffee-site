@@ -1,0 +1,245 @@
+{
+  "lang": "de",
+  "locale": "de-DE",
+  "name": "DE",
+  "meta": {
+    "title": "MIJOTA — Kaffee aus kleinen Röstungen, Heidelberg",
+    "description": "MIJOTA: in kleinen Chargen gerösteter Kaffee aus Heidelberg, frische Bohnen direkt zu dir nach Hause."
+  },
+  "nav": {
+    "menu": "Markt",
+    "beans": "Shop",
+    "origins": "Herkunft",
+    "about": "Über uns",
+    "visit": "Anfahrt",
+    "openMenu": "Menü öffnen",
+    "language": "Sprache",
+    "themeToLight": "Zum hellen Design wechseln",
+    "themeToDark": "Zum dunklen Design wechseln"
+  },
+  "hero": {
+    "eyebrow": "Geröstet in Heidelberg",
+    "title": "Kaffee, für den man sich Zeit nimmt.",
+    "lead": "Kleine Röstungen von Farmen, die wir beim Namen kennen – mit Sorgfalt in unserem kleinen Café zubereitet oder frisch zu dir nach Hause geschickt.",
+    "shop": "Bohnen kaufen",
+    "taste": "Probieren"
+  },
+  "menu": {
+    "eyebrow": "Samstagsmarkt · Heidelberg-Rohrbach",
+    "title": "Wir brühen Kaffee, den man schmeckt.",
+    "lead": "Jeden Samstag steht unsere Kaffeebar auf dem Wochenmarkt am Bolzplatz in Rohrbach – frisch gebrüht aus unseren eigenen Röstungen.",
+    "map": "In Google Maps öffnen",
+    "next": {
+      "today": "Heute auf dem Markt – kommen Sie vorbei!",
+      "tomorrow": "Morgen auf dem Markt",
+      "days": "Nächster Markt in {n} Tagen · {date}"
+    },
+    "tabs": { "espresso": "Espressobar", "filter": "Filter", "sweet": "Etwas Süßes" },
+    "items": {
+      "espresso": "Espresso",
+      "cortado": "Cortado",
+      "flat-white": "Flat White",
+      "cappuccino": "Cappuccino",
+      "oat-latte": "Hafer-Latte",
+      "v60": "V60 Handfilter",
+      "aeropress": "AeroPress",
+      "batch-brew": "Batch Brew",
+      "cold-brew": "Cold Brew",
+      "cardamom-bun": "Kardamomschnecke",
+      "almond-croissant": "Mandelcroissant",
+      "chocolate-cookie": "Zartbitter-Cookie",
+      "cheesecake": "Baskischer Käsekuchen"
+    }
+  },
+  "beans": {
+    "lead": "Geröstet am Dienstag, verschickt bis Donnerstag. Klick auf eine Tüte, um ihr Etikett zu lesen."
+  },
+  "origins": {
+    "lead": "Sechs Farmen auf drei Kontinenten. Wir kaufen direkt oder über Importeure, die wir kennen, zahlen über Fair-Trade-Preis und halten jedes Los rückverfolgbar.",
+    "params": {
+      "region": "Region",
+      "altitude": "Anbauhöhe",
+      "variety": "Varietät",
+      "process": "Aufbereitung",
+      "harvest": "Ernte",
+      "coffee": "Unser Kaffee"
+    },
+    "farms": {
+      "los-naranjos": {
+        "name": "Los Naranjos",
+        "country": "El Salvador",
+        "process": "Natural",
+        "story": "Eine Familienfarm an den Hängen des Vulkans Santa Ana, beschattet von Orangenbäumen, die ihr den Namen gaben. Die Pacamara-Kirschen trocknen drei Wochen langsam auf Hochbetten."
+      },
+      "san-juan": {
+        "name": "Kleinbauern von San Juan",
+        "country": "Mexiko",
+        "process": "Gewaschen",
+        "story": "Vierzig Familien mit je ein bis drei Hektar im Nebelwald von Chiapas. Sie verarbeiten gemeinsam in einer Gemeinschaftsmühle und teilen die Prämie."
+      },
+      "huila": {
+        "name": "Produzenten aus Huila",
+        "country": "Kolumbien",
+        "process": "Gewaschen",
+        "story": "Kleine Farmen um Pitalito im Süden von Huila, wo kühle Nächte die Reifung verlangsamen. Die Basis unseres Night-Owl-Espressos, jede Saison Los für Los ausgewählt."
+      },
+      "konga": {
+        "name": "Kooperative Konga",
+        "country": "Äthiopien",
+        "process": "Gewaschen",
+        "story": "Gartenkaffee von Tausenden Kleinbauern in der Gedeo-Zone, der Heimat des blumigen Yirgacheffe-Stils. Gewaschen und auf afrikanischen Hochbetten an der Station der Kooperative getrocknet."
+      },
+      "nyeri": {
+        "name": "Kleinbauern aus Nyeri",
+        "country": "Kenia",
+        "process": "Gewaschen",
+        "story": "Roter Vulkanboden an den Hängen des Mount Kenya und die klassischen SL-Varietäten. Doppelte Fermentation und Wässerung geben die helle, saftige Tasse, für die Kenia bekannt ist."
+      },
+      "gayo": {
+        "name": "Kooperative im Gayo-Hochland",
+        "country": "Indonesien",
+        "process": "Wet-Hulled",
+        "story": "Hoch in den Bergen von Aceh auf Sumatra wächst der Kaffee zwischen Kiefern und Avocadobäumen. Das Wet-Hulling gibt den tiefen, erdigen und würzigen Körper der Region."
+      }
+    }
+  },
+  "about": {
+    "text": "MIJOTA begann mit einem gebrauchten Röster in einer Heidelberger Garage und der festen Überzeugung, dass guter Kaffee ehrlicher Kaffee sein sollte. Heute rösten wir in kleinen Chargen, zahlen mehr als Fairtrade-Preise, und jede Tüte lässt sich bis zur Farm zurückverfolgen.",
+    "tagline": "Komm für den Flat White, bleib für das Gespräch.",
+    "stats": [
+      { "value": "12", "label": "Partnerfarmen" },
+      { "value": "48 Std.", "label": "von der Röstung bis zum Versand" },
+      { "value": "100 %", "label": "kompostierbare Tüten" }
+    ]
+  },
+  "visit": {
+    "roastery": {
+      "title": "Rösterei"
+    },
+    "market": {
+      "title": "Samstagsmarkt",
+      "text": "Jeden Samstag steht unsere Kaffeebar auf dem Wochenmarkt am Bolzplatz: Espresso, Filterkaffee und unsere Bohnen zum Mitnehmen."
+    },
+    "map": "In Google Maps öffnen",
+    "hours": [
+      { "days": "Mo – Fr", "time": "7:30 – 18:00" },
+      { "days": "Samstag", "time": "9:00 – 17:00" },
+      { "days": "Sonntag", "time": "10:00 – 15:00" }
+    ],
+    "openNow": "Jetzt geöffnet",
+    "closedNow": "Gerade geschlossen"
+  },
+  "footer": "Heidelberg-Rohrbach",
+  "legal": {
+    "imprint": "Impressum",
+    "privacy": "Datenschutzerklärung",
+    "terms": "AGB & Widerruf",
+    "termsShort": "AGB",
+    "withdrawal": "Widerrufsbelehrung",
+    "shippingLink": "Versandkosten",
+    "back": "Zurück zu MIJOTA",
+    "priceNote": "Alle Preise inkl. MwSt. Kaffee zzgl. {shipping}.",
+    "translation": "",
+    "notice": {
+      "title": "Datenschutz",
+      "ok": "OK",
+      "text": "Keine Cookies, kein Tracking. Ihr Browser speichert nur, was die Seite zum Funktionieren braucht, etwa Ihren Warenkorb. Mehr in der {privacy}."
+    }
+  },
+  "pack": {
+    "region": "Region",
+    "farm": "Farm / Produzent",
+    "variety": "Varietät",
+    "process": "Aufbereitung",
+    "altitude": "Anbauhöhe",
+    "taste": "Geschmack",
+    "roasted": "Geröstet am",
+    "bestBefore": "Mindestens haltbar bis",
+    "add": "In den Warenkorb",
+    "close": "Schließen",
+    "added": "{name} liegt im Warenkorb",
+    "hints": {
+      "region": "Das Anbaugebiet. Boden, Klima und Höhe dort prägen den Geschmack.",
+      "farm": "Wer den Kaffee angebaut und aufbereitet hat. Wir kaufen bei bekannten Produzenten, jede Tüte ist rückverfolgbar.",
+      "variety": "Die Sorte der Kaffeepflanze, wie die Rebsorte beim Wein. Jede schmeckt anders.",
+      "process": "Wie aus der gepflückten Kaffeekirsche eine trockene Rohbohne wurde. Das prägt den Geschmack so stark wie die Herkunft.",
+      "altitude": "Höhe über dem Meer. Weiter oben sind die Nächte kühler, die Kirschen reifen langsamer, die Tasse wird lebendiger und vielschichtiger.",
+      "taste": "Aromen, die der Kaffee aus Herkunft und Röstung mitbringt. Es wird nichts zugesetzt.",
+      "roasted": "Kaffee braucht nach dem Rösten ein paar Tage Ruhe und schmeckt etwa zwei Monate lang am besten.",
+      "bestBefore": "Auch danach noch gut, nur das Aroma lässt nach. Tüte verschlossen, kühl und dunkel lagern."
+    },
+    "glossary": {
+      "natural": { "term": "Natural", "hint": "Die ganze Kirsche trocknet mit der Bohne darin in der Sonne. Süß, fruchtig und kräftig." },
+      "washed": { "term": "Washed", "hint": "Das Fruchtfleisch wird entfernt und die Bohne vor dem Trocknen gewaschen. Klar, frisch und sauber." },
+      "pacamara": { "term": "Pacamara", "hint": "Eine Kreuzung aus Pacas und Maragogype aus El Salvador. Große Bohnen, kräftig und saftig." },
+      "bourbon": { "term": "Bourbon", "hint": "Eine klassische Sorte, benannt nach Réunion, früher Île Bourbon. Süß und ausgewogen." },
+      "typica": { "term": "Typica", "hint": "Eine der ältesten Sorten und Ursprung vieler anderer. Klar und fein." },
+      "caturra": { "term": "Caturra", "hint": "Eine kleinwüchsige natürliche Mutation von Bourbon. Lebendig mit schöner Süße." },
+      "castillo": { "term": "Castillo", "hint": "Eine kolumbianische Züchtung, robust gegen Kaffeerost. Weich und rund." },
+      "microLot": { "term": "Micro Lot", "hint": "Eine kleine Partie von einer Farm oder Parzelle, getrennt gehalten, weil sie heraussticht." },
+      "communityLot": { "term": "Community Lot", "hint": "Kaffee vieler Kleinbauern einer Gegend, gemeinsam aufbereitet." },
+      "houseBlend": { "term": "Hausmischung", "hint": "Unsere eigene Mischung mehrerer Kaffees, für einen gleichbleibend runden Geschmack." },
+      "filter": { "term": "Filter", "hint": "Heller geröstet für Handfilter, Filtermaschine oder French Press." },
+      "espresso": { "term": "Espresso", "hint": "Etwas dunkler geröstet für Siebträger und Mokkakanne. Passt gut zu Milch." },
+      "wholeBeans": { "term": "Ganze Bohnen", "hint": "Erst kurz vor dem Brühen mahlen: gemahlener Kaffee verliert sein Aroma in Minuten." }
+    }
+  },
+  "cart": {
+    "open": "Warenkorb öffnen",
+    "title": "Ihr Warenkorb",
+    "close": "Schließen",
+    "empty": "Ihr Warenkorb ist leer.",
+    "browse": "Kaffee auswählen",
+    "remove": "Entfernen",
+    "less": "Eins weniger",
+    "more": "Eins mehr",
+    "total": "Summe",
+    "payNote": "Bezahlung bei Lieferung oder Abholung.",
+    "checkout": "Zur Kasse",
+    "back": "Zurück zum Warenkorb",
+    "details": "Lieferdaten",
+    "name": "Vor- und Nachname",
+    "phone": "Telefon",
+    "email": "E-Mail",
+    "address": "Straße, PLZ, Ort",
+    "placeOrder": "Zahlungspflichtig bestellen",
+    "thanksTitle": "Vielen Dank",
+    "thanks": "Bestellung {id} ist eingegangen. Wir rufen Sie unter {phone} an, um die Lieferung zu bestätigen.",
+    "done": "Weiter",
+    "subtotal": "Zwischensumme",
+    "shipping": "Versand",
+    "free": "Kostenlos",
+    "freeFrom": "Versandkostenfrei ab {amount}",
+    "vat": "Inkl. MwSt.",
+    "accept": "Ich habe die {terms} und die {withdrawal} gelesen.",
+    "privacy": "Wir verwenden Ihre Angaben nur für diese Bestellung. Mehr in der {privacy}.",
+    "sending": "Wird gesendet…",
+    "error": "Die Bestellung konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder rufen Sie uns an."
+  },
+  "packs": {
+    "los-angeles": {
+      "country": "El Salvador",
+      "lot": "Micro Lot",
+      "process": "Natural",
+      "farm": "Los Angeles / Los Naranjos Coffee",
+      "tags": ["Röstkaffee", "Ganze Bohnen", "Filter"],
+      "taste": ["Getrocknete Heidelbeeren", "Milchschokolade", "Toffee"]
+    },
+    "san-juan": {
+      "country": "Mexiko",
+      "lot": "Community Lot",
+      "process": "Washed",
+      "farm": "Kleinbauern aus San Juan",
+      "tags": ["Röstkaffee", "Ganze Bohnen", "Espresso"],
+      "taste": ["Roter Apfel", "Kakao", "Brauner Zucker"]
+    },
+    "night-owl": {
+      "country": "Kolumbien",
+      "lot": "Hausmischung",
+      "process": "Washed",
+      "farm": "Verschiedene Produzenten",
+      "tags": ["Röstkaffee", "Ganze Bohnen", "Espresso"],
+      "taste": ["Dunkler Kakao", "Melasse", "Zeder"]
+    }
+  }
+}

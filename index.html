@@ -1,126 +1,260 @@
 <!doctype html>
-<html lang="en">
+<!-- Template: scripts/build.mjs fills it once per language from i18n/<lang>.json.
+     Double braces = an escaped text by its key path, triple braces = HTML the build generates, root = path to the site root. -->
+<html lang="{{lang}}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ember &amp; Bean — Small-batch coffee</title>
-  <meta name="description" content="Ember & Bean: small-batch roasted coffee, a cosy café and beans delivered to your door.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=Jost:wght@300;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="packs.css">
+  <script>
+    // theme before first paint: the system setting, unless switched by hand during this visit
+    localStorage.removeItem('theme'); // old saved choice that used to override the system
+    document.documentElement.dataset.theme = sessionStorage.getItem('theme')
+      || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  </script>
+  <title>{{meta.title}}</title>
+  <meta name="description" content="{{meta.description}}">
+  <link rel="icon" href="{{root}}favicon.svg" type="image/svg+xml">
+{{{alternates}}}
+  <link rel="stylesheet" href="{{root}}fonts/fonts.css">
+  <link rel="stylesheet" href="{{root}}style.css">
+  <link rel="stylesheet" href="{{root}}packs.css">
 </head>
 <body>
   <header class="nav">
-    <a class="logo" href="#top">Ember <span>&amp;</span> Bean</a>
-    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
-    <nav class="nav-links">
-      <a href="#menu">Menu</a>
-      <a href="#beans">Beans</a>
-      <a href="#about">About</a>
-      <a href="#visit">Visit</a>
-    </nav>
+    <a class="logo" href="#top" aria-label="MIJOTA">MIJOT<span class="wm-lambda"></span></a>
+    <div class="nav-right">
+      <nav class="nav-links">
+        <a href="#beans"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8z"/><path d="M9 10V6.5a3 3 0 0 1 6 0V10"/></svg>{{nav.beans}}</a>
+        <a href="#menu"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l1.6-5.5h14.8L21 9"/><path d="M3 9a2.25 2.25 0 0 0 4.5 0a2.25 2.25 0 0 0 4.5 0a2.25 2.25 0 0 0 4.5 0a2.25 2.25 0 0 0 4.5 0"/><path d="M5 11.2v9.3M19 11.2v9.3M5 15h14M3 20.5h18"/></svg>{{nav.menu}}</a>
+        <a href="#origins">{{nav.origins}}</a>
+        <a href="#about">{{nav.about}}</a>
+        <a href="#visit">{{nav.visit}}</a>
+      </nav>
+      <div class="nav-tools">
+{{{langSwitch}}}
+        <button class="theme-toggle" type="button"></button>
+      </div>
+      <button class="nav-toggle" aria-label="{{nav.openMenu}}" aria-expanded="false">☰</button>
+    </div>
   </header>
 
   <main id="top">
     <section class="hero">
       <div class="hero-text">
-        <p class="eyebrow">Roasted this week, poured today</p>
-        <h1>Coffee worth slowing down for.</h1>
-        <p class="lead">Small-batch roasts from farms we know by name, brewed with care in our little café — or shipped fresh to your door.</p>
+        <p class="eyebrow">{{hero.eyebrow}}</p>
+        <h1>{{hero.title}}</h1>
+        <p class="lead">{{hero.lead}}</p>
         <div class="hero-actions">
-          <a class="btn primary" href="#beans">Shop beans</a>
-          <a class="btn ghost" href="#menu">See the menu</a>
+          <a class="btn primary" href="#beans"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8z"/><path d="M9 10V6.5a3 3 0 0 1 6 0V10"/></svg>{{hero.shop}}</a>
+          <a class="btn ghost" href="#menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h12v3.5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 11h1.4a2.6 2.6 0 0 1 0 5.2H15.6"/><path d="M8 3.5c-.8 1 .8 2 0 3.2M12 3.5c-.8 1 .8 2 0 3.2"/><path d="M3 21h14"/></svg>{{hero.taste}}</a>
         </div>
       </div>
       <div class="hero-art" aria-hidden="true">
-        <div class="cup">
-          <div class="steam"><span></span><span></span><span></span></div>
-          <div class="cup-body"></div>
-          <div class="cup-handle"></div>
-          <div class="saucer"></div>
+        <div class="collage">
+          {{{heroBags}}}
+          <script>(() => { const b = document.querySelectorAll('.hero-bag'); b[0].hidden = true; b[Math.floor(Math.random() * b.length)].hidden = false; })();</script>
+          <svg class="cup" viewBox="0 0 260 240" aria-hidden="true">
+            <defs>
+              <filter id="cupBlur1" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.5"/></filter>
+              <filter id="cupBlur3" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+              <filter id="cupBlur6" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+              <radialGradient id="cupSaucerTop" cx="38%" cy="30%" r="75%"><stop offset="0" stop-color="#fffdfa"/><stop offset=".55" stop-color="#eee8de"/><stop offset="1" stop-color="#cfc6b9"/></radialGradient>
+              <linearGradient id="cupSaucerEdge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a79f92"/><stop offset=".35" stop-color="#d2cabd"/><stop offset="1" stop-color="#8d8579"/></linearGradient>
+              <radialGradient id="cupWell" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#d3cabd"/><stop offset=".8" stop-color="#e6e0d5"/><stop offset="1" stop-color="#f6f2eb"/></radialGradient>
+              <linearGradient id="cupBody" gradientUnits="userSpaceOnUse" x1="48" y1="0" x2="188" y2="0"><stop offset="0" stop-color="#b9b1a4"/><stop offset=".12" stop-color="#e8e2d8"/><stop offset=".3" stop-color="#fffdf9"/><stop offset=".48" stop-color="#f5f0e8"/><stop offset=".76" stop-color="#dad2c5"/><stop offset=".93" stop-color="#b3aa9b"/><stop offset="1" stop-color="#998f80"/></linearGradient>
+              <linearGradient id="cupBodyShade" gradientUnits="userSpaceOnUse" x1="0" y1="62" x2="0" y2="180"><stop offset=".55" stop-color="#3c2d1e" stop-opacity="0"/><stop offset="1" stop-color="#3c2d1e" stop-opacity=".28"/></linearGradient>
+              <linearGradient id="cupHandle" x1="0" y1="0" x2=".3" y2="1"><stop offset="0" stop-color="#fdfaf5"/><stop offset=".5" stop-color="#e0d9cd"/><stop offset="1" stop-color="#9f9688"/></linearGradient>
+              <linearGradient id="cupInner" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfc6b8"/><stop offset="1" stop-color="#f3eee6"/></linearGradient>
+              <radialGradient id="cupCoffee" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#2a1409"/><stop offset=".55" stop-color="#47260f"/><stop offset=".8" stop-color="#7a4823"/><stop offset=".94" stop-color="#b07a43"/><stop offset="1" stop-color="#5b3417"/></radialGradient>
+            </defs>
+            <g class="steam" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" filter="url(#cupBlur3)">
+              <path d="M96 48c-9-10 7-18-1-30s6-16 2-26"/>
+              <path d="M120 50c-8-12 8-20 0-32s7-18 3-28"/>
+              <path d="M143 48c-9-10 6-17-2-29s5-15 1-25"/>
+            </g>
+            <ellipse cx="132" cy="216" rx="116" ry="15" fill="#000" opacity=".55" filter="url(#cupBlur6)"/>
+            <ellipse cx="128" cy="202" rx="118" ry="24" fill="url(#cupSaucerEdge)"/>
+            <ellipse cx="128" cy="196" rx="118" ry="23" fill="url(#cupSaucerTop)"/>
+            <ellipse cx="128" cy="196" rx="113" ry="21" fill="none" stroke="#c8a96a" stroke-width="1.2" opacity=".85"/>
+            <ellipse cx="124" cy="196" rx="66" ry="12.5" fill="url(#cupWell)"/>
+            <path d="M24 192c18-12 55-18 104-18.5" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" opacity=".8"/>
+            <ellipse cx="128" cy="193" rx="50" ry="8" fill="#3b2f24" opacity=".5" filter="url(#cupBlur3)"/>
+            <g transform="translate(0 8)">
+              <path fill="url(#cupHandle)" fill-rule="evenodd" d="M158 112a30 26 0 1 0 60 0a30 26 0 1 0-60 0ZM173 112a17 14 0 1 0 34 0a17 14 0 1 0-34 0Z"/>
+              <ellipse cx="190" cy="112" rx="17" ry="14" fill="none" stroke="#8f8677" stroke-width="1.4" opacity=".6"/>
+              <path d="M172 96c10-10 30-11 40 0" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" opacity=".85"/>
+              <path fill="url(#cupBody)" d="M48 62C48 140 76 186 118 186C160 186 188 140 188 62Z"/>
+              <path fill="url(#cupBodyShade)" d="M48 62C48 140 76 186 118 186C160 186 188 140 188 62Z"/>
+              <ellipse cx="76" cy="112" rx="5" ry="34" fill="#fff" opacity=".75" filter="url(#cupBlur3)" transform="rotate(-8 76 112)"/>
+              <ellipse cx="179" cy="118" rx="2.5" ry="26" fill="#fff" opacity=".3" filter="url(#cupBlur1)" transform="rotate(10 179 118)"/>
+              <ellipse cx="118" cy="62" rx="70" ry="15" fill="#fdfbf7" stroke="#c8a96a" stroke-width="1.3"/>
+              <ellipse cx="118" cy="63.5" rx="65" ry="12.5" fill="url(#cupInner)"/>
+              <ellipse cx="118" cy="66.5" rx="61" ry="10" fill="url(#cupCoffee)"/>
+              <ellipse cx="95" cy="64.5" rx="15" ry="2.6" fill="#fff" opacity=".35" filter="url(#cupBlur1)"/>
+              <path d="M52 67c12 6 34 10 66 10" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" opacity=".9"/>
+            </g>
+          </svg>
+          <i class="bean"></i><i class="bean"></i><i class="bean"></i><i class="bean"></i>
         </div>
       </div>
     </section>
 
-    <section id="menu" class="section">
-      <h2>Menu</h2>
-      <div class="tabs" role="tablist">
-        <button class="tab active" data-tab="espresso" role="tab">Espresso bar</button>
-        <button class="tab" data-tab="filter" role="tab">Filter</button>
-        <button class="tab" data-tab="sweet" role="tab">Something sweet</button>
-      </div>
-      <ul class="menu-list" data-panel="espresso">
-        <li><span>Espresso</span><i></i><b>€2.40</b></li>
-        <li><span>Cortado</span><i></i><b>€3.10</b></li>
-        <li><span>Flat white</span><i></i><b>€3.60</b></li>
-        <li><span>Cappuccino</span><i></i><b>€3.50</b></li>
-        <li><span>Oat latte</span><i></i><b>€3.90</b></li>
-      </ul>
-      <ul class="menu-list" data-panel="filter" hidden>
-        <li><span>V60 pour-over</span><i></i><b>€4.20</b></li>
-        <li><span>AeroPress</span><i></i><b>€3.80</b></li>
-        <li><span>Batch brew</span><i></i><b>€2.90</b></li>
-        <li><span>Cold brew</span><i></i><b>€4.00</b></li>
-      </ul>
-      <ul class="menu-list" data-panel="sweet" hidden>
-        <li><span>Cardamom bun</span><i></i><b>€3.20</b></li>
-        <li><span>Almond croissant</span><i></i><b>€3.40</b></li>
-        <li><span>Dark chocolate cookie</span><i></i><b>€2.50</b></li>
-        <li><span>Basque cheesecake</span><i></i><b>€4.80</b></li>
-      </ul>
-    </section>
-
-    <section id="beans" class="section alt">
-      <h2>Our beans</h2>
-      <p class="section-lead">Roasted on Tuesdays, shipped by Thursday. Turn a bag over to read its label.</p>
+    <section id="beans" class="section">
+      <h2>{{nav.beans}}</h2>
+      <p class="section-lead">{{beans.lead}}</p>
       <div class="packs">
-<!-- packs -->
+{{{packs}}}
       </div>
+      <p class="price-note">{{{priceNote}}}</p>
     </section>
 
-    <section id="about" class="section about">
+    <section id="menu" class="section alt">
+      <div class="market-intro">
+        <div>
+          <p class="eyebrow">{{menu.eyebrow}}</p>
+          <h2>{{menu.title}}</h2>
+          <p class="section-lead">{{menu.lead}}</p>
+          <p class="market-next" id="marketNext" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="1.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span></span></p>
+          <p class="market-place">
+            <span>Bolzplatz / Marktplatz / Kerweplatz · Achim-von-Arnim-Straße · 69126 Heidelberg</span>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=49.380243%2C8.6911418" target="_blank" rel="noopener">{{menu.map}} ↗</a>
+          </p>
+        </div>
+        <svg class="market-art" viewBox="0 0 240 200" aria-hidden="true">
+          <path class="tint" d="M34.0 44L55.5 44L46.5 72L22.0 72ZM77.0 44L98.5 44L95.5 72L71.0 72ZM120.0 44L141.5 44L144.5 72L120.0 72ZM163.0 44L184.5 44L193.5 72L169.0 72Z"/>
+          <path d="M34 44H206L218 72H22ZM55.5 44L46.5 72M77.0 44L71.0 72M98.5 44L95.5 72M120.0 44L120.0 72M141.5 44L144.5 72M163.0 44L169.0 72M184.5 44L193.5 72"/>
+          <path d="M22 72a12.25 8 0 0 0 24.5 0a12.25 8 0 0 0 24.5 0a12.25 8 0 0 0 24.5 0a12.25 8 0 0 0 24.5 0a12.25 8 0 0 0 24.5 0a12.25 8 0 0 0 24.5 0a12.25 8 0 0 0 24.5 0a12.25 8 0 0 0 24.5 0"/>
+          <rect x="84" y="16" width="72" height="20" rx="2"/><path d="M98 36v8M142 36v8"/>
+          <text x="120" y="30.5" text-anchor="middle">MIJOTΛ</text>
+          <path d="M40 80V186M200 80V186"/>
+          <path class="tint" d="M30 132h180v54H30z"/><path d="M24 132H216M30 132v54M210 132v54M90 140v40M150 140v40"/>
+          <rect x="48" y="98" width="40" height="34" rx="3"/><path d="M48 106h40M62 114h12v5H62zM66 119v3"/><circle cx="80" cy="102" r="1.6"/>
+          <path d="M63 125h10l-1 7h-8z"/>
+          <path d="M106 124h12v4a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4zM118 125.5h1.5a2 2 0 0 1 0 4H118M103 132h18"/>
+          <path d="M126 124h12v4a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4zM138 125.5h1.5a2 2 0 0 1 0 4H138M123 132h18"/>
+          <path class="steam-line" d="M110 120c-2-3 2-5 0-8M114 120c-2-3 2-5 0-8M130 120c-2-3 2-5 0-8"/>
+          <path d="M158 100h24l-8 11h-8z"/><path d="M165 111v3h4v-3"/><path d="M160 114h14l2 7c1 5-1 11-9 11s-10-6-9-11z"/>
+          <path d="M8 186H232"/><path d="M14 186l2-5 2 5M54 186l2-4 2 4M186 186l2-5 2 5M226 186l1.5-4 1.5 4"/>
+          <circle cx="222" cy="176" r="9"/><path d="M222 172l3.6 2.6-1.4 4.2h-4.4l-1.4-4.2zM222 172v-5M225.6 174.6l4.6-1.5M224.2 178.8l2.8 3.8M219.8 178.8l-2.8 3.8M218.4 174.6l-4.6-1.5"/>
+        </svg>
+      </div>
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-tab="espresso" role="tab">{{menu.tabs.espresso}}</button>
+        <button class="tab" data-tab="filter" role="tab">{{menu.tabs.filter}}</button>
+        <button class="tab" data-tab="sweet" role="tab">{{menu.tabs.sweet}}</button>
+      </div>
+{{{menuLists}}}
+    </section>
+
+    <section id="origins" class="section origins">
+      <h2>{{nav.origins}}</h2>
+      <p class="section-lead">{{origins.lead}}</p>
+{{{origins}}}
+    </section>
+
+    <section id="about" class="section alt about">
       <div>
-        <h2>About us</h2>
-        <p>Ember &amp; Bean started with a second-hand roaster in a garage and a stubborn belief that good coffee should be honest coffee. Today we roast in small batches, pay above fair-trade prices and keep every bag traceable to the farm.</p>
-        <p>Come for the flat white, stay for the conversation.</p>
+        <h2>{{nav.about}}<svg class="title-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 21C8 18 11.5 13 13.5 6.5"/><path d="M13.5 6.5c.6-2.6 3.4-4.4 7-4c.2 3.3-2.4 6.3-7 4z"/><path d="M14 6.2l4-2.2"/><circle cx="7.6" cy="13.6" r="2.4"/><circle cx="11.8" cy="16.4" r="2.4"/><path d="M8.8 12.8a1 1 0 0 1 .2 1.1M13 15.6a1 1 0 0 1 .2 1.1"/></svg></h2>
+        <p>{{about.text}}</p>
+        <p>{{about.tagline}}</p>
       </div>
       <ul class="stats">
-        <li><b>12</b><span>partner farms</span></li>
-        <li><b>48 h</b><span>roast to shipment</span></li>
-        <li><b>100%</b><span>compostable bags</span></li>
+{{{stats}}}
       </ul>
     </section>
 
-    <section id="visit" class="section alt visit">
-      <div>
-        <h2>Visit</h2>
-        <p>Hauptstraße 12<br>Your Town</p>
-        <table class="hours">
-          <tr><td>Mon – Fri</td><td>7:30 – 18:00</td></tr>
-          <tr><td>Saturday</td><td>9:00 – 17:00</td></tr>
-          <tr><td>Sunday</td><td>10:00 – 15:00</td></tr>
-        </table>
-        <p class="open-now" id="openNow"></p>
+    <section id="visit" class="section visit">
+      <h2>{{nav.visit}}</h2>
+      <div class="visit-grid">
+        <div class="visit-card">
+          <svg class="visit-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 2.5h7l-2.2 4h-2.6z"/><path d="M12 6.5V8"/><rect x="3.5" y="8" width="17" height="8.5" rx="4.25"/><circle cx="8" cy="12.25" r="2"/><path d="M13 12.25h4.5"/><path d="M6 16.5v4M18 16.5v4M3.5 20.5h17"/></svg>
+          <p class="eyebrow">{{visit.roastery.title}}</p>
+          <p class="visit-place">Punkerstraße 2<br>69126 Heidelberg-Rohrbach</p>
+          <table class="hours">
+{{{hours}}}
+          </table>
+          <p class="open-now" id="openNow"></p>
+          <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Punkerstra%C3%9Fe%202%2C%2069126%20Heidelberg" target="_blank" rel="noopener">{{visit.map}} ↗</a>
+        </div>
+        <div class="visit-card">
+          <svg class="visit-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l1.6-5.5h14.8L21 9"/><path d="M3 9a2.25 2.25 0 0 0 4.5 0a2.25 2.25 0 0 0 4.5 0a2.25 2.25 0 0 0 4.5 0a2.25 2.25 0 0 0 4.5 0"/><path d="M5 11.2v9.3M19 11.2v9.3M5 15h14M3 20.5h18"/><path d="M9.5 15v-1.8a2.5 2.5 0 0 1 5 0V15"/></svg>
+          <p class="eyebrow">{{visit.market.title}}</p>
+          <p class="visit-place">Bolzplatz / Marktplatz / Kerweplatz<br>Achim-von-Arnim-Straße, 69126 Heidelberg-Rohrbach</p>
+          <p>{{visit.market.text}}</p>
+          <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=49.380243%2C8.6911418" target="_blank" rel="noopener">{{visit.map}} ↗</a>
+        </div>
       </div>
-      <form class="newsletter" id="newsletter">
-        <h3>Fresh roast news</h3>
-        <p>New origins and café events, once a month. No spam.</p>
-        <input type="email" required placeholder="you@example.com" aria-label="Email">
-        <button class="btn primary" type="submit">Subscribe</button>
-        <p class="form-msg" role="status"></p>
-      </form>
     </section>
   </main>
 
   <footer class="footer">
-    <p>© <span id="year"></span> Ember &amp; Bean · Roasted with care</p>
+    <p>© <span id="year"></span> MIJOTA · {{footer}}</p>
+{{{legalLinks}}}
   </footer>
 
-  <div class="cart-pill" id="cartPill" hidden>🛒 <span id="cartCount">0</span></div>
+  <div class="notice" id="notice" role="region" aria-label="{{legal.notice.title}}" hidden>
+    <p><b>{{legal.notice.title}}</b> {{{noticeText}}}</p>
+    <button class="btn small primary" type="button" id="noticeOk">{{legal.notice.ok}}</button>
+  </div>
+
+  <button class="cart-pill" id="cartPill" type="button" aria-label="{{cart.open}}" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8z"/><path d="M9 10V6.5a3 3 0 0 1 6 0V10"/></svg>
+    <span class="cart-count" id="cartCount">0</span>
+  </button>
+
+  <div class="cart" id="cart" hidden>
+    <div class="cart-backdrop" data-close></div>
+    <aside class="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <header class="cart-head">
+        <h2 id="cartTitle">{{cart.title}}</h2>
+        <button class="cart-x" type="button" aria-label="{{cart.close}}" data-close>×</button>
+      </header>
+
+      <section class="cart-step" data-step="cart">
+        <ul class="cart-items" id="cartItems"></ul>
+        <div class="cart-empty" id="cartEmpty">
+          <p>{{cart.empty}}</p>
+          <a class="btn ghost" href="#beans" data-close><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8z"/><path d="M9 10V6.5a3 3 0 0 1 6 0V10"/></svg>{{cart.browse}}</a>
+        </div>
+        <footer class="cart-foot" id="cartFoot">
+          <div class="cart-sum"><span>{{cart.subtotal}}</span><b class="js-subtotal"></b></div>
+          <div class="cart-sum"><span>{{cart.shipping}}</span><b class="js-shipping"></b></div>
+          <p class="cart-note js-free"></p>
+          <div class="cart-total"><span>{{cart.total}}</span><b class="js-total"></b></div>
+          <p class="cart-note">{{cart.vat}} · {{cart.payNote}}</p>
+          <button class="btn primary cart-go" type="button" data-to="details"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4.5" width="14" height="16.5" rx="1.5"/><path d="M9 3h6v3H9zM8.5 11h7M8.5 14.5h7M8.5 18h4"/></svg>{{cart.checkout}}</button>
+        </footer>
+      </section>
+
+      <form class="cart-step cart-form" data-step="details" id="orderForm" hidden>
+        <p class="cart-label">{{cart.details}}</p>
+        <label><span>{{cart.name}}</span><input name="name" autocomplete="name" required></label>
+        <label><span>{{cart.phone}}</span><input name="phone" type="tel" autocomplete="tel" pattern="[+0-9 \(\)\/\-]{6,}" required></label>
+        <label><span>{{cart.email}}</span><input name="email" type="email" autocomplete="email" required></label>
+        <label><span>{{cart.address}}</span><textarea name="address" rows="2" autocomplete="street-address" required></textarea></label>
+        <footer class="cart-foot">
+          <label class="cart-check"><input type="checkbox" name="accept" required><span>{{{checkoutAccept}}}</span></label>
+          <p class="cart-note">{{{checkoutPrivacy}}}</p>
+          <div class="cart-total"><span>{{cart.total}}</span><b class="js-total"></b></div>
+          <p class="cart-note">{{cart.vat}} · <span class="js-shipline"></span></p>
+          <p class="cart-error" id="orderError" role="alert" hidden>{{cart.error}}</p>
+          <button class="btn primary cart-go" type="submit"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3L3 10.5l7 2.5 2.5 7z"/><path d="M21 3L10 13"/></svg><span class="btn-label">{{cart.placeOrder}}</span></button>
+          <button class="cart-back" type="button" data-to="cart">← {{cart.back}}</button>
+        </footer>
+      </form>
+
+      <section class="cart-step cart-done" data-step="done" hidden>
+        <div class="cart-done-mark" aria-hidden="true">✓</div>
+        <h3>{{cart.thanksTitle}}</h3>
+        <p id="orderThanks"></p>
+        <button class="btn ghost" type="button" data-close><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>{{cart.done}}</button>
+      </section>
+    </aside>
+  </div>
   <div class="toast" id="toast" role="status"></div>
 
-  <script src="script.js"></script>
+  <script>window.I18N = {{{jsTexts}}};</script>
+  <script src="{{root}}common.js"></script>
+  <script src="{{root}}script.js"></script>
 </body>
 </html>

@@ -1,0 +1,11 @@
+{
+  "_comment": "Farms on the Origins map. Language-neutral facts here; name, country, process and story per language in i18n origins.farms.<id>. country = ISO code, picks the flag in scripts/flags.mjs. pack = id of the bag in data/packs.json made from this farm (optional). harvest = [first month, last month]. Sample content: replace with the real partner farms.",
+  "farms": [
+    { "id": "los-naranjos", "country": "SV", "pack": "los-angeles", "lat": 13.86, "lon": -89.8, "region": "Apaneca-Ilamatepec", "altitude": "1380 m", "variety": "Pacamara", "harvest": [11, 3] },
+    { "id": "san-juan", "country": "MX", "pack": "san-juan", "lat": 15.87, "lon": -92.72, "region": "Sierra Madre de Chiapas", "altitude": "1500 m", "variety": "Bourbon, Typica", "harvest": [12, 3] },
+    { "id": "huila", "country": "CO", "pack": "night-owl", "lat": 1.85, "lon": -76.05, "region": "Huila", "altitude": "1700 m", "variety": "Caturra, Castillo", "harvest": [10, 1] },
+    { "id": "konga", "country": "ET", "lat": 6.16, "lon": 38.2, "region": "Gedeo, Yirgacheffe", "altitude": "1900 m", "variety": "Heirloom", "harvest": [10, 1] },
+    { "id": "nyeri", "country": "KE", "lat": -0.42, "lon": 36.95, "region": "Nyeri", "altitude": "1750 m", "variety": "SL28, SL34", "harvest": [10, 12] },
+    { "id": "gayo", "country": "ID", "lat": 4.62, "lon": 96.85, "region": "Aceh, Gayo highlands", "altitude": "1500 m", "variety": "Ateng, Tim Tim", "harvest": [10, 6] }
+  ]
+}

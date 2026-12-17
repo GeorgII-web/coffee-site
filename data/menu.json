@@ -1,0 +1,21 @@
+{
+  "espresso": [
+    { "id": "espresso", "price": 2.4 },
+    { "id": "cortado", "price": 3.1 },
+    { "id": "flat-white", "price": 3.6 },
+    { "id": "cappuccino", "price": 3.5 },
+    { "id": "oat-latte", "price": 3.9 }
+  ],
+  "filter": [
+    { "id": "v60", "price": 4.2 },
+    { "id": "aeropress", "price": 3.8 },
+    { "id": "batch-brew", "price": 2.9 },
+    { "id": "cold-brew", "price": 4.0 }
+  ],
+  "sweet": [
+    { "id": "cardamom-bun", "price": 3.2 },
+    { "id": "almond-croissant", "price": 3.4 },
+    { "id": "chocolate-cookie", "price": 2.5 },
+    { "id": "cheesecake", "price": 4.8 }
+  ]
+}

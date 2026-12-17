@@ -1,0 +1,15 @@
+{
+  "_comment": "Operator data for the imprint, privacy policy and terms. Every value that starts with TODO must be filled in before the site goes live: the build lists them.",
+  "operator": "TODO: full name of the owner, or company name + legal form (e.g. MIJOTA GmbH)",
+  "representative": "TODO: managing director (for a GmbH), or delete the text after the colon",
+  "street": "Punkerstrasse 2",
+  "city": "69126 Heidelberg",
+  "phone": "TODO: phone number",
+  "email": "TODO: email address",
+  "register": "TODO: commercial register and number (e.g. Amtsgericht Mannheim, HRB 000000), or 'none'",
+  "vatId": "TODO: VAT ID according to § 27a UStG (DE…), or 'none'",
+  "food": "TODO: responsible food control authority (Lebensmittelüberwachung), e.g. Stadt Heidelberg, Bürgeramt",
+  "orderEndpoint": "https://formspree.io/f/xaejbrgw",
+  "shipping": { "price": 4.9, "freeFrom": 40, "area": "TODO: delivery area, e.g. Germany" },
+  "updated": "2026-12-17"
+}

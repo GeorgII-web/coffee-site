@@ -1,0 +1,47 @@
+<!doctype html>
+<!-- Template of the legal pages: scripts/build.mjs fills it per language and page (imprint, privacy, terms)
+     with the body from legal/(lang)/(page).html. Same placeholders as index.html. -->
+<html lang="{{lang}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    document.documentElement.dataset.theme = sessionStorage.getItem('theme')
+      || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  </script>
+  <title>{{{title}}} · MIJOTA</title>
+  <link rel="icon" href="{{root}}favicon.svg" type="image/svg+xml">
+{{{alternates}}}
+  <link rel="stylesheet" href="{{root}}fonts/fonts.css">
+  <link rel="stylesheet" href="{{root}}style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="../" aria-label="MIJOTA">MIJOT<span class="wm-lambda"></span></a>
+    <div class="nav-right">
+      <div class="nav-tools">
+{{{langSwitch}}}
+        <button class="theme-toggle" type="button"></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="legal">
+    <a class="legal-back" href="../">← {{legal.back}}</a>
+{{{body}}}
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> MIJOTA · {{footer}}</p>
+{{{legalLinks}}}
+  </footer>
+
+  <div class="notice" id="notice" role="region" aria-label="{{legal.notice.title}}" hidden>
+    <p><b>{{legal.notice.title}}</b> {{{noticeText}}}</p>
+    <button class="btn small primary" type="button" id="noticeOk">{{legal.notice.ok}}</button>
+  </div>
+
+  <script>window.I18N = {{{jsTexts}}};</script>
+  <script src="{{root}}common.js"></script>
+</body>
+</html>

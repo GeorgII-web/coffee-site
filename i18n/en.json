@@ -1,0 +1,245 @@
+{
+  "lang": "en",
+  "locale": "en-GB",
+  "name": "EN",
+  "meta": {
+    "title": "MIJOTA — Small-batch coffee, Heidelberg",
+    "description": "MIJOTA: small-batch roasted coffee from Heidelberg, beans delivered to your door."
+  },
+  "nav": {
+    "menu": "Market",
+    "beans": "Shop",
+    "origins": "Origins",
+    "about": "About us",
+    "visit": "Find us",
+    "openMenu": "Open menu",
+    "language": "Language",
+    "themeToLight": "Switch to light theme",
+    "themeToDark": "Switch to dark theme"
+  },
+  "hero": {
+    "eyebrow": "Roasted in Heidelberg",
+    "title": "Coffee worth slowing down for.",
+    "lead": "Small-batch roasts from farms we know by name, brewed with care in our little café — or shipped fresh to your door.",
+    "shop": "Shop beans",
+    "taste": "Taste it"
+  },
+  "menu": {
+    "eyebrow": "Saturday market · Heidelberg-Rohrbach",
+    "title": "Brewing a coffee you can taste.",
+    "lead": "Every Saturday our coffee bar stands at the local market on the football field in Rohrbach, brewing our own roasts fresh to order.",
+    "map": "Open in Google Maps",
+    "next": {
+      "today": "Today at the market – come by!",
+      "tomorrow": "Tomorrow at the market",
+      "days": "Next market in {n} days · {date}"
+    },
+    "tabs": { "espresso": "Espresso bar", "filter": "Filter", "sweet": "Something sweet" },
+    "items": {
+      "espresso": "Espresso",
+      "cortado": "Cortado",
+      "flat-white": "Flat white",
+      "cappuccino": "Cappuccino",
+      "oat-latte": "Oat latte",
+      "v60": "V60 pour-over",
+      "aeropress": "AeroPress",
+      "batch-brew": "Batch brew",
+      "cold-brew": "Cold brew",
+      "cardamom-bun": "Cardamom bun",
+      "almond-croissant": "Almond croissant",
+      "chocolate-cookie": "Dark chocolate cookie",
+      "cheesecake": "Basque cheesecake"
+    }
+  },
+  "beans": {
+    "lead": "Roasted on Tuesdays, shipped by Thursday. Click a bag to read its label."
+  },
+  "origins": {
+    "lead": "Six farms on three continents. We buy directly or through importers we know, pay above fair-trade prices and keep every lot traceable.",
+    "params": {
+      "region": "Region",
+      "altitude": "Altitude",
+      "variety": "Variety",
+      "process": "Process",
+      "harvest": "Harvest",
+      "coffee": "Our coffee"
+    },
+    "farms": {
+      "los-naranjos": {
+        "name": "Los Naranjos",
+        "country": "El Salvador",
+        "process": "Natural",
+        "story": "A family farm on the slopes of the Santa Ana volcano, shaded by orange trees that gave it its name. The Pacamara cherries dry slowly on raised beds for three weeks."
+      },
+      "san-juan": {
+        "name": "San Juan smallholders",
+        "country": "Mexico",
+        "process": "Washed",
+        "story": "Forty families farming one to three hectares each in the cloud forest of Chiapas. They process together at a community wet mill and share the premium."
+      },
+      "huila": {
+        "name": "Huila producers",
+        "country": "Colombia",
+        "process": "Washed",
+        "story": "Small farms around Pitalito in the south of Huila, where cool nights slow the ripening. The base of our Night Owl espresso, chosen lot by lot every season."
+      },
+      "konga": {
+        "name": "Konga cooperative",
+        "country": "Ethiopia",
+        "process": "Washed",
+        "story": "Garden coffee from thousands of smallholders in the Gedeo zone, the birthplace of Yirgacheffe's floral style. Washed and dried on African beds at the cooperative station."
+      },
+      "nyeri": {
+        "name": "Nyeri smallholders",
+        "country": "Kenya",
+        "process": "Washed",
+        "story": "Red volcanic soil on the slopes of Mount Kenya and the classic SL varieties. Double fermentation and soaking give the bright, juicy cup Kenya is known for."
+      },
+      "gayo": {
+        "name": "Gayo highland cooperative",
+        "country": "Indonesia",
+        "process": "Wet-hulled",
+        "story": "High in the mountains of Aceh on Sumatra, farmers grow coffee between pine and avocado trees. Wet-hulling gives the deep, earthy and spicy body of the region."
+      }
+    }
+  },
+  "about": {
+    "text": "MIJOTA started with a second-hand roaster in a Heidelberg garage and a stubborn belief that good coffee should be honest coffee. Today we roast in small batches, pay above fair-trade prices and keep every bag traceable to the farm.",
+    "tagline": "Come for the flat white, stay for the conversation.",
+    "stats": [
+      { "value": "12", "label": "partner farms" },
+      { "value": "48 h", "label": "roast to shipment" },
+      { "value": "100%", "label": "compostable bags" }
+    ]
+  },
+  "visit": {
+    "roastery": {
+      "title": "Roastery"
+    },
+    "market": {
+      "title": "Saturday market",
+      "text": "Every Saturday our coffee bar stands at the local market on the football field: espresso, filter and our beans to take home."
+    },
+    "map": "Open in Google Maps",
+    "hours": [
+      { "days": "Mon – Fri", "time": "7:30 – 18:00" },
+      { "days": "Saturday", "time": "9:00 – 17:00" },
+      { "days": "Sunday", "time": "10:00 – 15:00" }
+    ],
+    "openNow": "Open now",
+    "closedNow": "Closed right now"
+  },
+  "footer": "Heidelberg-Rohrbach",
+  "legal": {
+    "imprint": "Imprint",
+    "privacy": "Privacy policy",
+    "terms": "Terms & cancellation",
+    "termsShort": "terms",
+    "withdrawal": "cancellation policy",
+    "shippingLink": "shipping",
+    "back": "Back to MIJOTA",
+    "priceNote": "All prices incl. VAT. Coffee bags plus {shipping}.",
+    "translation": "This translation is for your convenience; the German version is binding.",
+    "notice": {
+      "title": "Privacy",
+      "ok": "OK",
+      "text": "No cookies, no tracking. Your browser only keeps what this site needs to work, such as your bag. More in the {privacy}."
+    }
+  },
+  "pack": {
+    "region": "Region",
+    "farm": "Farm / Producer",
+    "variety": "Variety",
+    "process": "Process",
+    "altitude": "Altitude",
+    "taste": "Taste",
+    "roasted": "Roasted on",
+    "bestBefore": "Best before",
+    "add": "Add to bag",
+    "close": "Close",
+    "added": "{name} added to your bag",
+    "hints": {
+      "region": "The area where the coffee grows. Its soil, climate and altitude shape the taste.",
+      "farm": "Who grew and processed the coffee. We buy from known producers, so every bag can be traced back.",
+      "variety": "The cultivar of the coffee plant, like the grape variety of a wine. Each one tastes different.",
+      "process": "How the picked coffee cherry became a dry green bean. It changes the taste as much as the origin.",
+      "altitude": "Height above sea level. Higher farms have cooler nights, the cherries ripen slower and the cup gets brighter and more complex.",
+      "taste": "Flavours the coffee carries from its origin and roast. Nothing is added.",
+      "roasted": "Coffee needs a few days to rest after roasting and tastes best within about two months.",
+      "bestBefore": "Still fine after this date, the aroma just fades. Keep the bag closed, cool and dark."
+    },
+    "glossary": {
+      "natural": { "term": "Natural", "hint": "The whole cherry dries in the sun with the bean inside. Sweet, fruity and full-bodied." },
+      "washed": { "term": "Washed", "hint": "The fruit is removed and the bean is washed before drying. Clean, bright and clear." },
+      "pacamara": { "term": "Pacamara", "hint": "A cross of Pacas and Maragogype from El Salvador. Big beans, bold and juicy." },
+      "bourbon": { "term": "Bourbon", "hint": "A classic variety named after Réunion, once Île Bourbon. Sweet and balanced." },
+      "typica": { "term": "Typica", "hint": "One of the oldest varieties and the parent of many others. Clean and delicate." },
+      "caturra": { "term": "Caturra", "hint": "A small natural mutation of Bourbon. Bright with good sweetness." },
+      "castillo": { "term": "Castillo", "hint": "A Colombian variety bred to resist leaf rust. Smooth and round." },
+      "microLot": { "term": "Micro lot", "hint": "A small batch from one farm or plot, kept separate because it stands out." },
+      "communityLot": { "term": "Community lot", "hint": "Coffee from many small farmers of one area, processed together." },
+      "houseBlend": { "term": "House blend", "hint": "Our own blend of several coffees, made for a steady, round taste." },
+      "filter": { "term": "Filter", "hint": "Roasted lighter for pour-over, filter machine or French press." },
+      "espresso": { "term": "Espresso", "hint": "Roasted a little darker for espresso machines and moka pots. Works well with milk." },
+      "wholeBeans": { "term": "Whole beans", "hint": "Grind just before brewing: ground coffee loses its aroma within minutes." }
+    }
+  },
+  "cart": {
+    "open": "Open your bag",
+    "title": "Your bag",
+    "close": "Close",
+    "empty": "Your bag is empty.",
+    "browse": "Choose a coffee",
+    "remove": "Remove",
+    "less": "One less",
+    "more": "One more",
+    "total": "Total",
+    "payNote": "Payment on delivery or at pickup.",
+    "checkout": "Checkout",
+    "back": "Back to bag",
+    "details": "Delivery details",
+    "name": "Full name",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Street, postcode, city",
+    "placeOrder": "Order with obligation to pay",
+    "thanksTitle": "Thank you",
+    "thanks": "Order {id} is placed. We will call you at {phone} to confirm the delivery.",
+    "done": "Continue",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "free": "Free",
+    "freeFrom": "Free shipping from {amount}",
+    "vat": "Incl. VAT",
+    "accept": "I have read the {terms} and the {withdrawal}.",
+    "privacy": "We use your details only to process this order. More in the {privacy}.",
+    "sending": "Sending…",
+    "error": "The order could not be sent. Please try again or call us."
+  },
+  "packs": {
+    "los-angeles": {
+      "country": "El Salvador",
+      "lot": "Micro lot",
+      "process": "Natural",
+      "farm": "Los Angeles / Los Naranjos Coffee",
+      "tags": ["Roasted coffee", "Whole beans", "Filter"],
+      "taste": ["Dried blueberries", "Milk chocolate", "Toffee"]
+    },
+    "san-juan": {
+      "country": "Mexico",
+      "lot": "Community lot",
+      "process": "Washed",
+      "farm": "San Juan smallholders",
+      "tags": ["Roasted coffee", "Whole beans", "Espresso"],
+      "taste": ["Red apple", "Cocoa", "Brown sugar"]
+    },
+    "night-owl": {
+      "country": "Colombia",
+      "lot": "House blend",
+      "process": "Washed",
+      "farm": "Various producers",
+      "tags": ["Roasted coffee", "Whole beans", "Espresso"],
+      "taste": ["Dark cocoa", "Molasses", "Cedar"]
+    }
+  }
+}
