@@ -19,6 +19,13 @@ document.querySelectorAll('.tab').forEach(tab => {
   });
 });
 
+// coffee packs: turn over to read the back label
+document.querySelectorAll('.pack').forEach(pack => {
+  const flip = () => pack.classList.toggle('flipped');
+  pack.querySelector('.flip').addEventListener('click', flip);
+  pack.querySelector('.pack-flip').addEventListener('click', flip);
+});
+
 // toast
 const toast = document.getElementById('toast');
 let toastTimer;

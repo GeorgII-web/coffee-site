@@ -1,0 +1,82 @@
+/* Coffee pack (stand-up pouch) drawn with CSS only. Colors per pack: --pack (bag), --pack-ink (print). */
+.packs { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 2.5rem 2rem; margin-top: 2.5rem; }
+.pack { display: flex; flex-direction: column; align-items: center; gap: 1rem; perspective: 1200px; }
+
+.pack-flip {
+  position: relative; width: 270px; aspect-ratio: 0.86;
+  transform-style: preserve-3d; transition: transform .8s cubic-bezier(.2, .7, .2, 1);
+}
+/* floor shadow (a filter on the flipper would break the 3D flip) */
+.pack-flip::before {
+  content: ""; position: absolute; left: 4%; right: 4%; bottom: -10px; height: 26px;
+  background: radial-gradient(closest-side, #2b1d1459, #2b1d1400); transform: translateZ(-1px);
+}
+.pack.flipped .pack-flip { transform: rotateY(180deg); }
+.pack:not(.flipped) .pack-flip:hover { transform: rotateY(-6deg) rotateX(3deg); }
+
+.pack-face {
+  position: absolute; inset: 0; backface-visibility: hidden; overflow: hidden;
+  background-color: var(--pack);
+  /* pouch shading: side folds, top seal, soft bulge and bottom gusset */
+  background-image:
+    linear-gradient(90deg, #0000002e 0, #00000000 7%, #00000000 93%, #0000002e 100%),
+    linear-gradient(180deg, #ffffff40 0, #ffffff10 13%, #0000001a 13.6%, #00000000 16%),
+    radial-gradient(120% 70% at 30% 45%, #ffffff33 0, #ffffff00 60%),
+    radial-gradient(90% 30% at 50% 102%, #00000033 0, #00000000 70%),
+    linear-gradient(160deg, #00000000 55%, #0000000f 56%, #00000000 62%);
+  border-radius: 6px 6px 14px 14px / 6px 6px 22px 22px;
+  clip-path: polygon(0 0, 100% 0, 100% 3%, 99% 3.6%, 100% 4.2%, 100% 100%, 0 100%, 0 4.2%, 1% 3.6%, 0 3%);
+  color: var(--pack-ink);
+}
+.pack-back { transform: rotateY(180deg); }
+
+/* zip line under the heat seal */
+.pack-zip {
+  position: absolute; top: 15%; left: 0; right: 0; height: 5px;
+  border-top: 1px solid #00000026; border-bottom: 1px solid #ffffff4d;
+}
+
+/* front */
+.pack-wordmark {
+  position: absolute; top: 46%; left: 0; right: 0; text-align: center;
+  font: 300 30px/1 Jost, 'Futura', sans-serif; letter-spacing: .12em; text-transform: uppercase;
+  white-space: nowrap;
+}
+.pack-sticker {
+  position: absolute; top: 62%; left: 18%; right: 18%; padding: 7px 0 6px;
+  background: #ffffff1f; border: 1px solid #ffffff2e;
+  display: flex; flex-direction: column; align-items: center; gap: 3px;
+  font: 500 9px Jost, sans-serif; letter-spacing: .12em; text-transform: uppercase;
+}
+.pack-sticker strong {
+  width: 100%; text-align: center; padding: 4px 0; margin: 2px 0;
+  background: var(--pack-ink); color: var(--pack); font-size: 13px; font-weight: 500;
+  box-shadow: 0 -3px 0 -2px var(--pack-ink), 0 3px 0 -2px var(--pack-ink);
+  outline: 1px solid var(--pack-ink); outline-offset: 2px;
+}
+
+/* back */
+.pack-valve {
+  position: absolute; top: 8%; left: 50%; width: 34px; height: 24px; transform: translateX(-50%);
+  border-radius: 50%; box-shadow: inset 0 2px 3px #00000033, inset 0 -2px 2px #ffffff66;
+}
+.pack-label {
+  position: absolute; left: 7%; right: 7%; bottom: 8%; padding: 6px 7px 5px;
+  background: #ffffff1a; border: 1px solid #ffffff26;
+  font: 500 6.4px/1.25 Jost, sans-serif; text-transform: uppercase; letter-spacing: .02em;
+}
+.pack-label .band {
+  background: var(--pack-ink); color: var(--pack); padding: 2px 4px; letter-spacing: .08em; font-size: 6.6px;
+}
+.pack-label i { font-style: normal; opacity: .6; padding: 0 2px; }
+.pack-label .grid { display: grid; grid-template-columns: 1fr 1fr; margin: 2px 0 3px; column-gap: 6px; }
+.pack-label .f { border-bottom: 1px solid var(--pack-ink); padding: 2px 0; }
+.pack-label .f.wide { grid-column: 1 / -1; }
+.pack-label dt { font-weight: 700; }
+.pack-label dd { margin: 0; }
+.pack-label .price { font: 500 13px Jost, sans-serif; padding: 3px 0; text-transform: none; }
+.pack-label .price small { font-size: 9px; }
+.pack-label .foot { font-size: 5.6px; }
+
+.pack-actions { display: flex; gap: .5rem; }
+.small-ghost { padding: .45rem 1rem; font-size: .9rem; }
